@@ -1,0 +1,35 @@
+<html>
+<body>
+<button onclick="handleclick()">click me</button>
+<p  style="color:red"; id="res"></p>
+<script>
+function handleclick(){
+let x=200
+if (x>=10 && x<=50){
+  console.log("its bwt 10 to 50")
+  document.getElementById("res").textContent="its bwt 10 to 50";
+
+}
+else if(x>50 && x<=100){
+  console.log("its bwt 50 to 100")
+  document.getElementById("res").textContent="its bwt 50 to 100";
+
+}
+
+else if(x>100){
+  console.log("its greater than 100")
+ document.getElementById("res").textContent="its greater than 100";
+
+
+}
+else{
+  console.log("its less than 10")
+document.getElementById("res").textContent="its less than 10";
+
+
+}
+
+}
+</script>
+</body>
+</html>
